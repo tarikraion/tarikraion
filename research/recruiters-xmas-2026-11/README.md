@@ -194,3 +194,26 @@ One find is directly relevant to Raion: **TTC Group** recruits for AI-infrastruc
 - **Contact based outside the UK:** Impax, Saragossa, primehire, Akkar, ON3 Works and SO Digital.
 
 Apollo returned shortened surnames for "Rory G", "Charles S" and "Callum D". They were not completed.
+
+## Round 5: `recruiter-lookalikes-round5-certus-2026-11-30.csv` (+ `...-round5-reserve-...csv`)
+
+50 decision makers at 50 UK agencies that look like **Certus Recruitment Group** (Justin Byrne): small, founder-led agencies recruiting go-to-market roles (sales, marketing, customer success, RevOps) and/or technology roles for tech and SaaS companies. 20 more are in the reserve file, each with the reason it was held back.
+
+**Nothing repeats.** Every agency was checked against the user's list, rounds 1–4 (names, websites and email domains) and known sister brands.
+
+**How they were found.**
+- 289 candidates from Apollo's free company lookup (UK; tags such as sales, SaaS, GTM, marketing, customer-success, IT-sales and startup recruitment; 3–200 staff), plus about 20 found by web search.
+- Each homepage was read to confirm a GTM-for-tech and/or tech recruitment focus.
+- Apollo had no email credits, so **every email is published in full on the agency's own live site** (team, contact, privacy or job pages; Cloudflare-protected addresses decoded). No address was guessed and no data broker was used.
+- Each person was confirmed as current by Companies House (active director) and/or the live team page. Every email domain has MX records.
+- Before delivery I re-fetched every source page and confirmed the email is on it, for all 50.
+
+**Confidence.** There was no mail-server (SMTP) check this round, because the Apify budget is used up and outbound SMTP is not available here. Treat these as "published and current" rather than "mailbox confirmed".
+
+**Reserve (20).** These were held back for one of these reasons:
+- the source could not be re-checked because of a bot check;
+- the surname was taken from Companies House because the site gives only a first name;
+- 1–2 person firms;
+- a borderline fit;
+- a CFO contact;
+- the email appears only on a 2021–25 post.
