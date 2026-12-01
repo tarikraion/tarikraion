@@ -217,3 +217,29 @@ Apollo returned shortened surnames for "Rory G", "Charles S" and "Callum D". The
 - a borderline fit;
 - a CFO contact;
 - the email appears only on a 2021–25 post.
+
+## Round 6: `recruiter-lookalikes-round6-2026-12-01.csv`
+
+50 main and 19 reserve decision makers at 69 UK tech and GTM-for-tech recruitment agencies. The `list` column says `main` or `reserve`, and each reserve row's `notes` gives the reason it was held back.
+
+**Nothing repeats.** None of these is on the user's list, in rounds 1–5 (reserve included), among the agencies screened in round 5, or a known sister brand of any of them. Sister brands caught this round include ITR Ascent (TechNET), Runtime Recruiting (Strive), Change Digital (Head Resourcing), NearTech Search (3Search), Osmii (Zebra People), Digisourced (Recann) and Method Resourcing (Sanderson).
+
+**Where the 69 came from:**
+- 102 new UK tech, IT, data, cyber and cloud recruitment agencies from Apollo's free company lookup;
+- 57 agencies from rounds 3–4 that had been confirmed as tech recruiters but had no Apollo email at the time;
+- agencies found on agencycentral's IT agency listings and through web search.
+
+**How the emails were checked:**
+- Every email is published in full on the agency's own live site. No address was guessed and no data broker was used.
+- Each person was confirmed current through Companies House and/or the live team page.
+- Every email domain has MX records.
+- I re-fetched all 69 source pages myself and confirmed the email is on each one.
+- There was no SMTP mailbox check, for the same reasons as round 5.
+
+**Readiness signal.** The `readiness_signal` column records signs that an agency is ready to buy now, such as hiring consultants, a new office, a new brand or a 2026 expansion. 26 of the 50 main agencies have one.
+
+**Reserve (19).** Agencies were held back for one of these reasons:
+- the surname had to be inferred;
+- the contact is not a confirmed director;
+- 1–2 person firms;
+- a borderline fit, such as embedded/electronics, EdTech, audit/risk or a generalist division.
