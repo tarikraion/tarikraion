@@ -243,3 +243,37 @@ Apollo returned shortened surnames for "Rory G", "Charles S" and "Callum D". The
 - the contact is not a confirmed director;
 - 1–2 person firms;
 - a borderline fit, such as embedded/electronics, EdTech, audit/risk or a generalist division.
+
+## Round 7: `recruiter-lookalikes-round7-certus-2026-12-01.csv`
+
+95 more UK agencies that look like Certus. The `list` column splits them:
+- **58 `main`:** clean.
+- **37 `flagged`:** the `flag_category` column gives the reason, which is one of:
+  - fit or activity doubt: 19;
+  - small firm (1–2 people): 9;
+  - surname inferred: 5;
+  - contact is not the founder or MD: 3;
+  - not re-verified (site refused the re-check): 1.
+
+**How they were found.** Eight regional searches ran in parallel:
+- London (GTM-led);
+- London (tech-led);
+- South East;
+- East of England;
+- North West;
+- Yorkshire and the North East;
+- Midlands;
+- South West, Wales, Scotland and Northern Ireland.
+
+Each search combined Apollo's free company lookup, agencycentral listings and web search.
+
+**Dedup.** Every agency passed `check7.py`, which checks against:
+- the user's list;
+- rounds 1–6, reserves included;
+- every agency screened in rounds 5–6;
+- known sister brands;
+- the other regional searches.
+
+**Emails.** Every email is published in full on the agency's own live site. None was guessed and none came from a data broker. Each person was confirmed through Companies House and/or the live team page, and every email domain has MX records. I re-fetched 94 of the 95 source pages myself; Stream Search refused the re-check and is flagged.
+
+**Why fewer than 100 clean.** The UK pool of Certus-like agencies that publish a decision maker's own email is getting thin. Most remaining good fits publish only info@ or hello@ addresses, and those are listed as `no_email` in the working files. Partway through, the run also hit the shared web-search cap and Apollo's hourly lookup limit.
