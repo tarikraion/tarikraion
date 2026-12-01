@@ -188,3 +188,36 @@ I re-checked all 163 known providers (the 105-partner list, the 13 UK providers 
 - **Unstated region or block size:** Hyperstack's A grade and Nebius's large-block availability need confirming.
 - **Non-EU/US capacity** needs KYC and a check against the 16 Nov 2026 US remote-access rule.
 - **Weak mailboxes:** Fuse publishes only an energy-support address (use its /compute form); Lambda's address is from 2022.
+
+## New GPU buyers, deep research (1 Dec 2026)
+
+### `new-gpu-buyers-deep-2026-12-01.csv`
+
+**32 NEW buyers** with contacts. Every one printed NEW against the roughly 800 companies already known to Raion (buyers, providers, rejects and exclusions), checked with the g50 `gchk.sh` script.
+
+- **How they were found:** 8 segment searches, covering:
+  - US labs and gen media;
+  - US and Canada vertical AI and agents;
+  - Europe and UK startups;
+  - robotics, autonomy and defence;
+  - AI for science;
+  - enterprise and regulated buyers;
+  - public sector and tenders;
+  - inference platforms and Israel.
+- **Signals:** dated since 2 Sep 2026.
+- **Contacts:** 1–3 decision makers each. LinkedIn is given only where it was seen.
+- **Emails:** removed from this repo copy. The scratchpad deliverable keeps 5 published, re-verified emails.
+- **Rejected:** 171 candidates.
+
+### `known-gpu-buyers-fresh-signals-2026-12-01.csv`
+
+**120 companies already on Raion's lists** with fresh signals since September, useful for re-engaging now. Examples:
+- Fireworks signed a 36-month B300 reservation.
+- EuroHPC re-published its AI Gigafactory call (€10bn).
+- Leibniz Hannover's Soofi tender received zero bids.
+- ElevenLabs is raising at $33B.
+- Magnific spends hundreds of millions a year on compute.
+
+### Why only 32 new
+
+The known set already covers almost every company with a funding round, model launch or GPU tender between Sep and Nov 2026. One agent checked all 283 US AI rounds of $30M+ in that window, and every relevant one was already known. Crunchbase's monthly allowance also ran out, and the session's web-search cap was reached.
