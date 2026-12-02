@@ -221,3 +221,17 @@ I re-checked all 163 known providers (the 105-partner list, the 13 UK providers 
 ### Why only 32 new
 
 The known set already covers almost every company with a funding round, model launch or GPU tender between Sep and Nov 2026. One agent checked all 283 US AI rounds of $30M+ in that window, and every relevant one was already known. Crunchbase's monthly allowance also ran out, and the session's web-search cap was reached.
+
+## `urgent-gpu-buyers-52-2026-12-02.csv`: urgent buyers with ready money (2 Dec 2026)
+
+52 GPU buyers that need capacity now or within about 90 days and have the money to pay for it. Rows are ranked with UK/Europe first:
+- 21 are headquartered in the UK or Europe;
+- 5 are US-headquartered with a UK or EU presence;
+- 26 are in the US, Canada or Israel.
+
+**How they were chosen:** 130 candidates came from Raion's research pool of about 600 buyers. Each was re-checked against live sources on 2 Dec for three things:
+- a dated urgency signal since September;
+- evidence of money (a round of $30M+ in the last 12 months, ARR, profit, cash, or a funded tender);
+- current decision makers.
+
+**Emails:** removed from this repo copy. The scratchpad deliverable has 60 decision-maker emails at 36 of the companies, each marked "on file: high/medium" or "published", with MX checked.
