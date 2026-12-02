@@ -158,3 +158,7 @@ Each one is in the agent outputs with a reason. They fall into these groups:
 - **Token-only networks:** NetMind, Flux (in administration).
 - **Not credible:** ATAI Systems, Media Stream AI.
 - **Not UK HQ:** UKDedicated (team.blue), Leaseweb, HOSTKEY, Define Tech, SeiMaxim, LeaderGPU, Oblivus (UK company dissolved).
+
+## `partner-decision-makers-6co-2026-12-02.csv`
+
+30 partnership and decision-making contacts at 6 modular AI-facility and GPU-cloud companies the user named: Submer Group (including Corenix, Radian Arc and Rubix), Crusoe, Polarise, ModulEdge, ParTec AG and Kontena. Every name and title is confirmed by a 2026 source or a live page. A LinkedIn URL is given only where one was seen. Personal emails are removed from this copy.
