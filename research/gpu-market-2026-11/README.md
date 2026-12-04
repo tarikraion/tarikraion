@@ -235,3 +235,7 @@ The known set already covers almost every company with a funding round, model la
 - current decision makers.
 
 **Emails:** removed from this repo copy. The scratchpad deliverable has 60 decision-maker emails at 36 of the companies, each marked "on file: high/medium" or "published", with MX checked.
+
+## `competitors-lithos-ai-goodfire-2026-12-04.csv`
+
+Competitors of Lithos AI (GPU inference platforms that rent capacity) and of Goodfire (interpretability and alignment labs): 22 companies, each with funding, dated GPU-need evidence and C-level contacts, plus 25 excluded companies and the reason for each. Personal emails are removed from this copy.
