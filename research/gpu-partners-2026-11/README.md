@@ -162,3 +162,7 @@ Each one is in the agent outputs with a reason. They fall into these groups:
 ## `partner-decision-makers-6co-2026-12-02.csv`
 
 30 partnership and decision-making contacts at 6 modular AI-facility and GPU-cloud companies the user named: Submer Group (including Corenix, Radian Arc and Rubix), Crusoe, Polarise, ModulEdge, ParTec AG and Kontena. Every name and title is confirmed by a 2026 source or a live page. A LinkedIn URL is given only where one was seen. Personal emails are removed from this copy.
+
+## Modular data-centre partners (4 Dec 2026)
+- `modular-dc-partners-have-and-deploying-2026-12-04.csv`: 28 companies that have at least one live modular, containerised or prefab AI/GPU data centre AND a dated 2026 deployment. Regions: Europe/UK 12, North America 8, Asia-Pacific/LatAm 8. The user's six named partners are ranked first. Each row carries live deployments, 2026 pipeline, MW, GPU specs, the partnership angle for Raion, a named leader and verbatim evidence quotes. All 88 quotes were re-checked against their source pages on 2026-12-04. Borderline rows carry a `caveat`. Email addresses are removed from this copy.
+- `modular-dc-partners-excluded-with-reasons-2026-12-04.csv`: the 114 companies checked and excluded, with reasons and sources.
