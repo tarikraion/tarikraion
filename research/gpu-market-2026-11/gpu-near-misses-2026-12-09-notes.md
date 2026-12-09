@@ -4,8 +4,8 @@ Companion to `new-gpu-buyers-and-providers-2026-12-09.csv`. These companies fit 
 
 ## Counts
 - Near-miss companies: 168 (40 buyers, 128 providers)
-- With a verified decision-maker email: 57 companies, 68 emails (21 buyers, 36 providers)
-- No decision-maker email published anywhere we could reach after 4-5 hunts: 111 companies (company mailbox given where one exists)
+- With a verified decision-maker email: 58 companies, 69 emails (22 buyers, 36 providers)
+- No decision-maker email published anywhere we could reach after 5-6 hunts: 110 companies (company mailbox given where one exists)
 
 ## How the emails were found and checked
 - Near-miss hunt (9 agents, 135 companies): 17 new emails kept, plus 1 earlier-rejected ISAIC contact re-confirmed as a borderline decision maker.
@@ -46,6 +46,7 @@ Companion to `new-gpu-buyers-and-providers-2026-12-09.csv`. These companies fit 
 | buyer | Valo Health | Brett Blackman, PhD | SVP, Chief Operating Officer | second review 9 Dec: confirmed - flagged |
 | buyer | AIEnergy Bridge | Ricardo "Rick" Garcia | Co-Founder & Chief Operating Officer | second review 9 Dec: confirmed - flagged |
 | buyer | AIEnergy Bridge | Chris Yurko (Christopher Yurko) | Co-Founder & Chief Executive Officer | second review 9 Dec: confirmed - flagged |
+| buyer | CVTI SR (Centrum vedecko-technických informácií Slovenskej republiky) | Ing. Róbert Gálik, MBA | Generálny riaditeľ (Director General) | checked by hand 9 Dec (6th pass; 2026 government contract) |
 | provider | Ancapex | Dmitriy Kim | Co-Founder, Business Development (Ancapex / WINBOUM LTD) | second review 9 Dec: confirmed |
 | provider | Argentum AI | Andrew Sobko | Founder & CEO, Argentum AI | second review 9 Dec: confirmed |
 | provider | Atlancis Technologies (Servernah Cloud) | Toney Webala | Co-Founder & CTO | second review 9 Dec: confirmed - flagged |
